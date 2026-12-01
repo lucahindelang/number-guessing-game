@@ -1,24 +1,39 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="de">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GuessingGame</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Number Guessing Game · luca.hindelang</title>
+  <meta name="description" content="Errate eine zufällige Zahl zwischen 0 und 100 – mit so wenigen Versuchen wie möglich.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="https://www.lucahindelang.com/assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="lh.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>Errate eine zufällige Zahl</header>
-    <div class="container">
-        <h2 id="headline">Bitte geben Sie eine Zahl ein.</h2>
+  <main class="lh-shell">
+    <section class="lh-panel">
+      <header class="lh-head">
+        <a class="lh-logo" href="https://www.lucahindelang.com/" title="Zu lucahindelang.com" aria-label="Zu lucahindelang.com">l<span>.</span>h<span>.</span></a>
+        <div class="lh-title"><p class="lh-eyebrow">Browser-Spiel</p><h1>Number Guessing Game</h1></div>
+        <a class="lh-gh" href="https://github.com/lucahindelang/number-guessing-game" target="_blank" rel="noopener noreferrer" title="Code auf GitHub"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg><span>Code</span></a>
+      </header>
+      <div class="lh-body guess">
+        <p class="lh-hint">Errate eine zufällige Zahl zwischen 0 und 100. Nach jedem Tipp erfährst du, ob sie größer oder kleiner ist.</p>
+        <h2 id="headline">Bitte gib eine Zahl ein.</h2>
         <form onsubmit="guessTheNumber(); return false;">
-            <input id="numberInput" type="number" required placeholder="1 - 100">
-            <button>Raten!</button>
+          <input id="numberInput" type="number" inputmode="numeric" min="0" max="100" required placeholder="0 – 100" autocomplete="off">
+          <button>Raten!</button>
         </form>
         <h3 id="displayTries">Versuche: 0</h3>
-    </div>
-    <script src="script.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
-
-    
+      </div>
+    </section>
+    <footer class="lh-foot">
+      <a href="https://www.lucahindelang.com/work/html_css_js/">← Weitere Projekte</a>
+      <a href="https://www.lucahindelang.com/">lucahindelang.com</a>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/js-confetti@latest/dist/js-confetti.browser.js"></script>
 </body>
 </html>
